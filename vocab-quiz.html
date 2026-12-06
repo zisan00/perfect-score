@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocab Blitz – Perfect Score</title>
+  <meta name="description" content="A fast, Kahoot-style IELTS vocabulary quiz with timed questions, points and streaks." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="vocab-quiz.css" />
+  <script defer src="vocab-quiz-data.js"></script>
+  <script defer src="vocab-quiz-engine.js"></script>
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+     ========================= -->
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand" aria-label="Go to homepage">
+      <img id="siteLogo" src="logo.png" alt="Perfect Score logo" />
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="roadmap.html">Roadmap</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="resources.html">Resources</a>
+      <button id="themeToggle" class="btn btn-ghost icon-btn" type="button" aria-label="Toggle dark mode">
+        🌙
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- =========================
+     QUIZ
+     ========================= -->
+<section class="section">
+  <div class="container">
+    <div class="breadcrumb">
+      Vocabulary <span>→</span> Vocab Blitz
+    </div>
+    <div class="psk" id="quizApp">
+      <!-- Quiz rendered by vocab-quiz-engine.js -->
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     FOOTER
+     ========================= -->
+<footer class="footer">
+  <div class="container center">
+    <p>© 2026 Perfect Score. Speed builds fluency.</p>
+  </div>
+</footer>
+
+<script src="theme.js"></script>
+</body>
+</html>
